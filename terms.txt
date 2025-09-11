@@ -1,0 +1,43 @@
+Terms of Service — v1.0
+
+For Amren
+
+Effective Date: 09/11/25
+
+1. Access
+
+Use of the bot is a privilege, not a right.
+
+Access may be revoked at any time, for any reason, without notice.
+
+2. Acceptable Use
+
+You may not use the bot for illegal, abusive, or disruptive activities.
+
+You are responsible for any actions taken in your server(s) while using the bot.
+
+3. Premium Features
+
+Some features of the bot may require payment.
+
+Unauthorized commercial use of the bot is prohibited.
+
+Terms of payment, refunds, and feature access will be published separately.
+
+4. Availability
+
+The bot is provided "as is."
+
+No guarantees of uptime, data integrity, or feature availability are made.
+
+5. Liability
+
+The developer(s) are not liable for damages or losses arising from your use, misuse, or inability to use the bot.
+
+6. Changes
+
+These Terms may be updated at any time.
+
+The version number (e.g., v1.0) and effective date will be updated when changes are made.
+
+Continued use of the bot after changes are published constitutes acceptance of the new Terms.

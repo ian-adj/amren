@@ -1,0 +1,32 @@
+LICENSE v1.0
+
+Proprietary Software License
+Copyright © Ian Watkins 2025. All rights reserved.
+
+1. Grant of Use
+
+You are granted a non-exclusive, non-transferable license to use this software for personal and non-commercial purposes only.
+
+2. Restrictions
+
+You may not copy, distribute, sell, sublicense, rent, host, or otherwise make the software available to others without explicit written permission from the author.
+
+You may not modify, reverse engineer, or create derivative works of the software without permission.
+
+3. Commercial Use
+
+Any commercial use (including but not limited to resale, hosted service offerings, or paid access) requires a separate commercial license agreement with the author.
+
+4. Disclaimer
+
+This software is provided "as is," without warranty of any kind. The author is not liable for damages arising from the use of this software.
+
+5. Versioning & Updates
+
+This license applies to the copy of the software you obtained under License v1.0.
+
+The author may release new versions of this license (v2.0, v3.0, etc.) in the future.
+
+New versions of the license apply only to future releases of the software.
+
+Copies obtained under an older version remain governed by that version’s terms.
